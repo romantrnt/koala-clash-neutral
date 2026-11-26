@@ -1,0 +1,102 @@
+/* Koala Neutral */
+:root:root {
+  --background: #eeeeee !important;
+  --foreground: #242424 !important;
+  --card: #fafafa !important;
+  --card-foreground: #242424 !important;
+  --popover: #ffffff !important;
+  --popover-foreground: #242424 !important;
+  --primary: #303030 !important;
+  --primary-foreground: #ffffff !important;
+  --secondary: #e3e3e3 !important;
+  --secondary-foreground: #242424 !important;
+  --muted: #e5e5e5 !important;
+  --muted-foreground: #606060 !important;
+  --accent: #dcdcdc !important;
+  --accent-foreground: #161616 !important;
+  --border: #cecece !important;
+  --input: #b5b5b5 !important;
+  --ring: #707070 !important;
+  --stroke: #a0a0a0 !important;
+  --sidebar: #e7e7e7 !important;
+  --sidebar-foreground: #303030 !important;
+  --sidebar-primary: #353535 !important;
+  --sidebar-primary-foreground: #ffffff !important;
+  --sidebar-accent: #d9d9d9 !important;
+  --sidebar-accent-foreground: #161616 !important;
+  --sidebar-border: #cacaca !important;
+  --sidebar-ring: #707070 !important;
+  --profile-inactive: #f4f4f4 !important;
+  --stroke-profile-inactive: #bcbcbc !important;
+  --profile-active: #e0ebe3 !important;
+  --stroke-profile-active: #71927a !important;
+  --stroke-power-on: #477653 !important;
+  --gradient-start-power-on: #d3e2d7 !important;
+  --gradient-end-power-on: #d3e2d7 !important;
+  --stroke-power-off: #985858 !important;
+  --gradient-start-power-off: #ead9d9 !important;
+  --gradient-end-power-off: #ead9d9 !important;
+  --success: #376b43 !important;
+  --success-foreground: #ffffff !important;
+  --warning: #805c17 !important;
+  --warning-foreground: #ffffff !important;
+  --destructive: #a04444 !important;
+  --destructive-foreground: #ffffff !important;
+}
+:root.dark, .dark.dark {
+  --background: #202020 !important;
+  --foreground: #ededed !important;
+  --card: #2a2a2a !important;
+  --card-foreground: #ededed !important;
+  --popover: #292929 !important;
+  --popover-foreground: #ededed !important;
+  --primary: #e0e0e0 !important;
+  --primary-foreground: #202020 !important;
+  --secondary: #333333 !important;
+  --secondary-foreground: #ededed !important;
+  --muted: #303030 !important;
+  --muted-foreground: #b5b5b5 !important;
+  --accent: #383838 !important;
+  --accent-foreground: #ffffff !important;
+  --border: #414141 !important;
+  --input: #505050 !important;
+  --ring: #a8a8a8 !important;
+  --stroke: #565656 !important;
+  --sidebar: #242424 !important;
+  --sidebar-foreground: #dedede !important;
+  --sidebar-primary: #dedede !important;
+  --sidebar-primary-foreground: #202020 !important;
+  --sidebar-accent: #353535 !important;
+  --sidebar-accent-foreground: #ffffff !important;
+  --sidebar-border: #404040 !important;
+  --sidebar-ring: #a8a8a8 !important;
+  --profile-inactive: #2b2b2b !important;
+  --stroke-profile-inactive: #505050 !important;
+  --profile-active: #34453b !important;
+  --stroke-profile-active: #72967d !important;
+  --stroke-power-on: #92b89b !important;
+  --gradient-start-power-on: #4e6a57 !important;
+  --gradient-end-power-on: #4e6a57 !important;
+  --stroke-power-off: #c08f8f !important;
+  --gradient-start-power-off: #694d4d !important;
+  --gradient-end-power-off: #694d4d !important;
+  --success: #82b28e !important;
+  --success-foreground: #142018 !important;
+  --warning: #d8b16a !important;
+  --warning-foreground: #211b10 !important;
+  --destructive: #df9292 !important;
+  --destructive-foreground: #241717 !important;
+}
+
+:root:root { --koala-map-tone: .45; --koala-map-opacity: .24; color-scheme: light; }
+:root.dark, .dark.dark { --koala-map-tone: .45; --koala-map-opacity: .38; color-scheme: dark; }
+html, body, #root { background-color: var(--background) !important; color: var(--foreground) !important; }
+[data-slot="sidebar-wrapper"] { background-color: var(--background) !important; }
+/* Preserve the original map and its native blur outside the home page. */
+img[src*="map_darktheme-"], img[src*="map_lighttheme-"] {
+  filter: grayscale(1) brightness(0) invert(var(--koala-map-tone)) !important;
+  opacity: var(--koala-map-opacity) !important;
+}
+img[src*="map_darktheme-"].blur-3xl, img[src*="map_lighttheme-"].blur-3xl {
+  filter: grayscale(1) brightness(0) invert(var(--koala-map-tone)) blur(64px) !important;
+}

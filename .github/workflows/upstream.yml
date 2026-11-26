@@ -1,0 +1,31 @@
+name: Koala compatibility
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '18 9 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  stable-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the theme
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Read latest stable Koala Clash source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="$(gh api repos/coolcoala/koala-clash/releases/latest --jq .tag_name)"
+          git check-ref-format "refs/tags/$tag"
+          git clone --depth 1 --branch "$tag" -- https://github.com/coolcoala/koala-clash.git "$RUNNER_TEMP/koala"
+          echo "Checking $tag ($(git -C "$RUNNER_TEMP/koala" rev-parse HEAD))"
+      - name: Check theme API and palette hooks
+        run: node tests/upstream.mjs "$RUNNER_TEMP/koala" --source-only
