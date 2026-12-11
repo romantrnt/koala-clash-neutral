@@ -2,25 +2,27 @@
 
 # Koala Neutral
 
+[![Stylesheet: Download CSS](https://img.shields.io/badge/Stylesheet-Download%20CSS-3C7261?style=flat-square&logo=css&logoColor=white)](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) [![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-584096?style=flat-square&logo=github&logoColor=white)](https://github.com/romantrnt/koala-clash-neutral/releases/tag/v1.0.0) [![Build checks](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml/badge.svg?branch=main)](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml)
+
 A grayscale theme for [Koala Clash](https://github.com/coolcoala/koala-clash). Light and dark still switch normally; connection states keep their colors.
 
 [**Download neutral.css**](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) · [View source](neutral.css) · [Русский](README.ru.md)
 
 <img src="docs/readme/palette.png" width="390" alt="Actual Koala Neutral light and dark colors, with the green connected state">
 
-[![Build checks](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml/badge.svg?branch=main)](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml)
-
 ## Install once
 
-1. Open Koala Clash **Settings** and click its version number **7 times**. This reveals Koala’s built-in theme controls.
-2. In **Appearance → Theme**, select **Default**. If the editor already contains CSS, copy it somewhere before replacing it.
-3. Click **Edit Theme** (the pencil), replace the contents with the downloaded CSS, and click **Confirm**. **Auto**, **Light**, and **Dark** still work.
+1. Download [neutral.css](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css).
+2. In Koala Clash **Settings**, click the version number **seven times** to reveal the native theme controls.
+3. Under **Appearance → Theme**, choose **Default**, open **Edit Theme** (the pencil), copy any existing CSS somewhere safe, then paste the downloaded CSS and confirm.
 
-Using **Default** keeps the theme when Koala switches to or refreshes a subscription that does not supply custom CSS. Koala saves the stylesheet in its user data, separate from the app installation. Keep upgrading through the official updater or the package manager you installed it with. The theme does not automatically replace its own CSS.
+| If you want to… | Do this |
+| --- | --- |
+| Keep the theme during subscription refresh | Install into **Default**. Auto, Light and Dark still follow the normal Koala controls. |
+| Keep Default untouched | Use **Import Theme** and pick **Koala Neutral**. Some subscription changes can send Koala back to Default. |
+| Undo the theme | Open the same editor and restore the old CSS, or clear the editor if it was empty. |
 
-**Prefer not to replace Default?** Choose **Import Theme**, select `neutral.css`, then pick **Koala Neutral** in the dropdown. Koala may switch back to Default during a subscription refresh or switch.
-
-**Restore:** Open the editor for the same theme and paste the previous CSS back, or clear it if it was empty. If a subscription explicitly supplies a theme, Koala may still apply it: choose Default again if you want Neutral. A reset or a different installation profile may require reinstalling the theme.
+Koala saves the stylesheet in its own user data. Update the official app normally; the CSS is not a replacement build and does not update itself.
 
 ## Compatibility
 
