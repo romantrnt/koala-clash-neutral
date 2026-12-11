@@ -1,5 +1,9 @@
 # Koala Neutral
 
+[English](README.md)
+
+<img src="docs/showcase/cover.webp" width="1280" alt="Палитры светлой и тёмной темы Koala Neutral">
+
 Серо-графитовая тема для [Koala Clash](https://github.com/coolcoala/koala-clash). Работает со светлым, тёмным и системным режимами. Карта приглушена, но красный и зелёный статусы подключения остаются различимы.
 
 [**Скачать CSS**](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css)

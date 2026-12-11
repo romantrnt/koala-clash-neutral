@@ -1,5 +1,7 @@
 # Koala Neutral
 
+<img src="docs/showcase/cover.webp" width="1280" alt="Koala Neutral, real light and dark color palettes">
+
 A neutral light and dark theme for [Koala Clash](https://github.com/coolcoala/koala-clash). Grayscale surfaces and a quieter map, with green and red still distinct for connection status. Keep the official app and its normal updates.
 
 [**Download CSS**](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) · [View CSS](neutral.css) · [Инструкция на русском](README.ru.md)
