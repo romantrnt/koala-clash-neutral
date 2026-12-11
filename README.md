@@ -1,12 +1,14 @@
+<img align="right" width="96" height="96" src="docs/readme/mascot.png" alt="">
+
 # Koala Neutral
 
-<img src="docs/showcase/cover.webp" width="1280" alt="Koala Neutral, real light and dark color palettes">
+A grayscale theme for [Koala Clash](https://github.com/coolcoala/koala-clash). Light and dark still switch normally; connection states keep their colors.
 
-[![Theme: Download CSS](https://img.shields.io/badge/Theme-Download%20CSS-376451?style=flat-square&logo=css&logoColor=white)](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) [![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-475563?style=flat-square&logo=github&logoColor=white)](https://github.com/romantrnt/koala-clash-neutral/releases/tag/v1.0.0) [![Build checks](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml/badge.svg?branch=main)](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml)
+[**Download neutral.css**](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) · [View source](neutral.css) · [Русский](README.ru.md)
 
-A neutral light and dark theme for [Koala Clash](https://github.com/coolcoala/koala-clash). Grayscale surfaces and a quieter map, with green and red still distinct for connection status. Keep the official app and its normal updates.
+<img src="docs/readme/palette.png" width="390" alt="Actual Koala Neutral light and dark colors, with the green connected state">
 
-[**Download CSS**](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) · [View CSS](neutral.css) · [Инструкция на русском](README.ru.md)
+[![Build checks](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml/badge.svg?branch=main)](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml)
 
 ## Install once
 
