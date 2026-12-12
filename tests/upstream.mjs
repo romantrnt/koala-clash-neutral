@@ -7,6 +7,8 @@ import vm from 'node:vm'
 
 const [dir, mode] = process.argv.slice(2)
 assert(dir, 'Usage: node tests/upstream.mjs PATH_TO_UPSTREAM_CHECKOUT')
+assert(existsSync(path.join(dir, 'src/renderer/src/components/settings/appearance-confis.tsx')),
+  'Native theme editor is absent in this upstream checkout. The editor-based installation was checked on 1.4.1/1.6.1; 1.7.1 removed it and ignores default.css. See README.md#compatibility.')
 const read = (file) => readFile(path.join(dir, file), 'utf8')
 const [upstream, appearance, actions, style, profile] = await Promise.all([
   read('src/main/resolve/theme.ts'),
