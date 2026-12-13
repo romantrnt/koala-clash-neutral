@@ -1,4 +1,4 @@
-[English](README.md) · [**Русский**](README.ru.md) · [简体中文](README.zh-CN.md)
+[English](README.md) | [**Русский**](README.ru.md) | [简体中文](README.zh-CN.md)
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-6B7280?style=flat-square)](LICENSE)
 
