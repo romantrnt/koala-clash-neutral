@@ -1,4 +1,4 @@
-[English](README.md) · [Русский](README.ru.md) · [**简体中文**](README.zh-CN.md)
+[English](README.md) | [Русский](README.ru.md) | [**简体中文**](README.zh-CN.md)
 
 [![Stylesheet: Download CSS](https://img.shields.io/badge/Stylesheet-Download%20CSS-3C7261?style=flat-square&logo=css&logoColor=white)](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) [![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-584096?style=flat-square&logo=github&logoColor=white)](https://github.com/romantrnt/koala-clash-neutral/releases/tag/v1.0.0) [![Build checks](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml/badge.svg?branch=main)](https://github.com/romantrnt/koala-clash-neutral/actions/workflows/upstream.yml)
 
