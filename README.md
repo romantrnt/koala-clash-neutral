@@ -1,3 +1,7 @@
+[**English**](README.md) · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
+
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-6B7280?style=flat-square)](LICENSE)
+
 <img align="right" width="96" height="96" src="docs/readme/mascot.png" alt="">
 
 # Koala Neutral
@@ -6,9 +10,9 @@
 
 A grayscale theme for [Koala Clash](https://github.com/coolcoala/koala-clash). Light and dark still switch normally; connection states keep their colors.
 
-**Check your Koala Clash version first.** The installation below was checked against **1.4.1 and 1.6.1**. In **1.7.1 and the current stable 1.7.4**, upstream removed the standalone theme editor/import controls, and the loader ignores custom CSS stored as `default.css`. These instructions do not install the theme on those releases. [Compatibility](#compatibility)
+**Check your Koala Clash version first.** The installation below was checked against **1.4.1 and 1.6.1**. In **1.7.1 and the checked 1.7.4**, upstream removed the standalone theme editor/import controls, and the loader ignores custom CSS stored as `default.css`. These instructions do not install the theme on those releases. [Compatibility](#compatibility)
 
-[**Download neutral.css**](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) · [View source](neutral.css) · [Русский](README.ru.md)
+[**Download neutral.css**](https://github.com/romantrnt/koala-clash-neutral/releases/latest/download/neutral.css) · [View source](neutral.css)
 
 <img src="docs/readme/palette.png" width="390" alt="Actual Koala Neutral light and dark colors, with the green connected state">
 
@@ -35,3 +39,7 @@ The native theme loader and palette were checked against release source **1.4.1*
 The workflow reports upstream compatibility changes; a failed check is not a successful theme installation. No repackaged app, installer, config or subscription is required. No app downgrade is recommended here.
 
 Unofficial stylesheet. Koala Clash is maintained by its upstream authors.
+
+## License
+
+This repository uses [GNU GPL v3.0](LICENSE). Upstream rights and authorship remain unchanged.
